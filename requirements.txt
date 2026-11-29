@@ -1,0 +1,9 @@
+numpy==1.26.*
+pyyaml
+scipy
+transforms3d
+h5py
+typed-argument-parser
+pyprojroot
+pynrrd
+tqdm

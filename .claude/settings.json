@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git commit *)",
+      "Bash(git reset --hard *)",
+      "Bash(gh pr *)",
+      "Bash(gh release *)",
+      "Bash(gh repo *)"
+    ],
+    "additionalDirectories": [
+      "../ros_ws",
+      "../OpencvCameraCalibration",
+      "../python_tools",
+      "../external"
+    ]
+  }
+}

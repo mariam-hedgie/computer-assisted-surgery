@@ -1,0 +1,22 @@
+# Non-ROS repos. Cloned next to this repo, outside the colcon workspace.
+repositories:
+  python_tools/nrrd_to_adf:
+    type: git
+    url: https://github.com/hisashiishida/nrrd_to_adf.git
+    version: devel
+  python_tools/Saint-analysis-utils:
+    type: git
+    url: https://github.com/jabarragann/Saint-analysis-utils.git
+    version: main
+  python_tools/saint_phantoms:
+    type: git
+    url: https://github.com/jabarragann/saint_phantoms.git
+    version: main
+  OpencvCameraCalibration:
+    type: git
+    url: https://github.com/jabarragann/OpencvCameraCalibration.git
+    version: main
+  external/FoundationStereo:
+    type: git
+    url: https://github.com/NVlabs/FoundationStereo.git
+    version: master

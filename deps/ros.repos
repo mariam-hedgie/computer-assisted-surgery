@@ -1,0 +1,19 @@
+# ROS 2 workspace repos (same layout as volumetric_drilling/vcs/user.vcs).
+# Tracks branches. Use ros.lock.repos for the exact commits used in experiments.
+repositories:
+  ambf:
+    type: git
+    url: https://github.com/WPI-AIM/ambf.git
+    version: ambf-3.0
+  saint/volumetric_drilling_saint:
+    type: git
+    url: https://github.com/jabarragann/volumetric_drilling.git
+    version: main
+  saint/ambf_registration_plugin:
+    type: git
+    url: https://github.com/LCSR-CIIS/ambf_registration_plugin.git
+    version: ros2
+  saint/ambf_tf_plugin:
+    type: git
+    url: https://github.com/LCSR-CIIS/ambf_tf_plugin.git
+    version: ros2
