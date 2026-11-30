@@ -28,7 +28,7 @@ Repo versions are listed in deps/*.repos; exact commits in deps/ros.lock.repos.
 
 ## Commands (run inside the VM / WSL / Linux)
 - Setup once: `bash scripts/install_deps.sh && bash scripts/fetch_repos.sh`
-- Build: `bash scripts/build.sh` (or `bash scripts/build.sh ambf`)
+- Build: `bash scripts/build.sh` (or `bash scripts/build.sh AMBF`)
 - Load env: `source scripts/env.sh` (sets $SAINT_DIR)
 - Demo: `bash scripts/run_demo.sh`
 

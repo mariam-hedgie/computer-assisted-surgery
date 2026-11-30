@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build AMBF + SAINT. Sources come from $SRC_WS/src, output goes to $BUILD_DIR.
 #   bash scripts/build.sh              # everything
-#   bash scripts/build.sh ambf         # only AMBF (good first test)
+#   bash scripts/build.sh AMBF         # only AMBF (good first test)
 set -eo pipefail
 source "$(dirname "$0")/config.sh"
 source "/opt/ros/$ROS_DISTRO/setup.bash"

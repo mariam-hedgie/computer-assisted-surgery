@@ -52,7 +52,7 @@ bash scripts/fetch_repos.sh
 
 **5. Build**
 ```bash
-bash scripts/build.sh ambf    # AMBF alone first (quicker to debug)
+bash scripts/build.sh AMBF    # AMBF alone first (quicker to debug)
 bash scripts/build.sh         # then everything
 ```
 

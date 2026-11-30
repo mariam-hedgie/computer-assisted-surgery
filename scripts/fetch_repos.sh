@@ -6,6 +6,8 @@
 set -euo pipefail
 source "$(dirname "$0")/config.sh"
 mkdir -p "$SRC_WS/src"
+# Shared folders (VM/WSL) are owned by the host user; let git work in them.
+git config --global --get-all safe.directory 2>/dev/null | grep -qx '\*' || git config --global --add safe.directory '*'
 vcs import --recursive --skip-existing "$LAB_DIR" < "$REPO_DIR/deps/tools.repos"
 case "${1:-}" in
   --lock) vcs import --recursive "$SRC_WS/src" < "$REPO_DIR/deps/ros.lock.repos" ;;
