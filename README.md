@@ -1,4 +1,4 @@
-# computer-assisted-surgery
+# SAINTSight
 
 SMARTS lab work on the SAINT surgical navigation system: microscope calibration, and
 using stereo microscope point clouds to correct digital-twin drilling (MICCAI target).
