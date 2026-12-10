@@ -56,31 +56,8 @@ bash scripts/build.sh AMBF    # AMBF alone first (quicker to debug)
 bash scripts/build.sh         # then everything
 ```
 
-**6. Run Juan's demo** (voxel phantom + drill replaying recorded motion)
+**6. Run demo** (voxel phantom + drill replaying recorded motion)
 ```bash
 bash scripts/run_demo.sh
 ```
 Press Enter in the left pane (AMBF) first, then the right pane. `Ctrl+b` then arrows switches panes; `Ctrl+b d` leaves.
-
-## Coding with Claude Code
-Run Claude Code where the simulator runs (the VM, WSL or Linux), from this folder.
-It reads `CLAUDE.md` (project context) and `.claude/settings.json` (asks before push/commit/PR,
-no Claude attribution, access to the sibling repos) automatically.
-
-## Daily use
-```bash
-source scripts/env.sh          # loads ROS, the build and the venv
-cd "$SAINT_DIR"                # Juan's scene repo
-```
-
-## Data
-Raw data stays out of git. `C2/` holds the sample stereo calibration set
-(`microscope_d7_c2.zip` from Juan, left/right PNG pairs). Get it from Juan or the lab drive.
-
-## How external code is referenced
-- `deps/ros.repos` and `deps/tools.repos` list each repo and branch. `fetch_repos.sh` clones them
-  with `vcs` (the standard ROS tool), so this repo stays small.
-- `deps/ros.lock.repos` pins exact commits. Run `bash scripts/freeze_repos.sh` when you get results
-  and commit the lock file; `bash scripts/fetch_repos.sh --lock` reproduces that exact setup.
-- To use their code from yours: C++/ROS packages and Python modules are available after
-  `source scripts/env.sh`. In docs or comments, link a GitHub permalink at the pinned commit.
